@@ -1,4 +1,4 @@
-- Give user option do enable or disable special characters
+- Give user option to enable or disable special characters
 - ask if user wants to make another before exiting application
 - give ability to automatically copy new password to the user's clipboard
 - Add period to special characters
