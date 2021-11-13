@@ -1,3 +1,2 @@
 - ask if user wants to make another before exiting application
 - give ability to automatically copy new password to the user's clipboard
-- Create method for making a password in this format: Password.123 and ask user which type they would like
